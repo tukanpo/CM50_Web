@@ -106,7 +106,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 120
     container:
-      image: unityci/editor:ubuntu-6000.5.0f1-webgl-3.2.2
+      image: unityci/editor:ubuntu-6000.7.0f1-webgl-4.0.0
     environment:
       name: cm50-release-build
     env:
