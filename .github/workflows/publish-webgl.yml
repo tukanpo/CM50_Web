@@ -107,6 +107,8 @@ jobs:
     timeout-minutes: 120
     container:
       image: unityci/editor:ubuntu-6000.7.0f1-webgl-4.0.0
+      # Unity 6.7 needs 1 GiB of shared memory for the Asset Database client.
+      options: --shm-size=2g
     environment:
       name: cm50-release-build
     env:
